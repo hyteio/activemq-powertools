@@ -1,0 +1,16 @@
+= HYTE :: ActiveMQ :: Power Tools
+:doctype: article
+:description: Awesome tools for enterprise ActiveMQ developers and DevOps
+:license-type: Apache License 2.0
+:author: Matt Pavlovich
+:email: matt.pavlovich@hyte.io
+:revnumber: v1.0
+:revdate: 2025-10-20
+
+== Overview
+
+The HYTE ActiveMQ Power Tools are a set of missing tools that enterprise users need for Apache ActiveMQ
+
+== Open Source
+
+These tools are fully open-source and available via Apache License 2.0 (same as Apache ActiveMQ). The goal is for these tools to reach maturity and then be accepted into the upstream Apache ActiveMQ project.
